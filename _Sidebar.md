@@ -1,1 +1,5 @@
-This is a custom sidebar.
+#This is a custom sidebar.
+
+1. Link 1
+2. Link 2.
+3. Link 3.
